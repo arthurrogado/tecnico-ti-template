@@ -6,8 +6,8 @@ direto, sem instalar framework nem subir servidor.
 
 > Este é um repositório-modelo. Os trechos `{{...}}` (nome do repo, agente,
 > diretório de projetos e caminho do repo) são preenchidos por
-> [`scripts/bootstrap.sh`](scripts/bootstrap.sh). Nenhum dado pessoal, de
-> negócio ou de máquina vem junto: o conteúdo é genérico de propósito.
+> [`scripts/bootstrap.sh`](scripts/bootstrap.sh). O template começa genérico:
+> cada pessoa adiciona os próprios dados, skills e projetos depois.
 
 ## Em uma frase
 
@@ -76,14 +76,6 @@ inteiro — as skills só poupam digitação.
 - [docs/como-usar.md](docs/como-usar.md) — do clone ao primeiro conhecimento registrado
 - [docs/como-funciona.md](docs/como-funciona.md) — wiki, `S-id`, hosts, skills, agente global
 - [docs/convencoes.md](docs/convencoes.md) — commits, nomes de página, segredos, caminhos
-
-## O que fica de fora (de propósito)
-
-- Nenhum dado de negócio, marca, cliente, host pessoal ou token.
-- Nenhuma skill específica de empresa; o núcleo são as 4 skills da wiki mais
-  `session-close`. Se você criar outras, mantenha-as em pacote separado.
-- Nenhuma dependência do Speckit: `specs/` é opcional e pode ser editado à mão.
-- Sem servidor, sem banco, sem runtime obrigatório além de `bash` e `python3`.
 
 ## Requisitos
 
