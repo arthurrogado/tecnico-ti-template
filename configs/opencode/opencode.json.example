@@ -1,0 +1,5 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "<provedor/modelo-principal>",
+  "small_model": "<provedor/modelo-pequeno>"
+}

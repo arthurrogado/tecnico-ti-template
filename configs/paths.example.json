@@ -1,0 +1,10 @@
+{
+  "name": "tecnico_ti",
+  "agent": "tecnico-ti",
+  "projects_dir": "~/Dev",
+  "repo_dir": "~/Dev/tecnico_ti",
+  "hosts": ["desktop"],
+  "projects": {
+    "projeto-exemplo": "~/Dev/projeto-exemplo"
+  }
+}

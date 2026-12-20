@@ -1,0 +1,15 @@
+tmp/
+*.env
+**/*.env
+**/*.env.*
+!**/*.env.example
+
+# Configuração local gerada pelo bootstrap (nunca versionar)
+configs/paths.json
+
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+.playwright-mcp/
